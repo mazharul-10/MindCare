@@ -1,0 +1,221 @@
+{
+  "n": 1027,
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@mindcare.local",
+      "role": "admin",
+      "status": "active",
+      "salt": "aa33b7febef400e90d7060d6fd80ded2",
+      "hash": "4cf668e752abd4ef8a92889a4227fee518c513cd66385f15dfa62604704b99aef54b025db62313bc40540da9b78e4c68061c5ae488cefdeb61345acc5a96ab9b"
+    },
+    {
+      "id": 1001,
+      "username": "tanim095",
+      "email": "251-35-095@diu.edu.bd",
+      "salt": "999412ef585a7f3b5e7a949ce760c870",
+      "hash": "ed5ea71b8d542ef65d82ba0235f6fb111fb4b493849a8a2b915afe535da3b82bf951984d40190c47d0cc84568789571b3ec355676e32ab56f2b77be9cfb45a67",
+      "role": "counselor",
+      "status": "active",
+      "name": "Md Tanim",
+      "spec": "Team Leader",
+      "qual": "MSc in Psychology",
+      "exp": 1,
+      "bio": "New counselor."
+    },
+    {
+      "id": 1005,
+      "username": "mosaddek029",
+      "email": "251-35-029@diu.edu.bd",
+      "salt": "61b102bb601c93e194285d8567074413",
+      "hash": "7a60679cf9cfa228fc1605a0972e3c443700fb39343d24728d27d76a6964dc516eed8a098429296b438c138022483eff1c7894b071aa7681197a9f7b4a28fa2f",
+      "role": "student",
+      "status": "active"
+    }
+  ],
+  "slots": [
+    {
+      "id": 1004,
+      "cid": 1001,
+      "date": "2026-12-13",
+      "time": "10:00 AM",
+      "booked": true
+    }
+  ],
+  "appts": [
+    {
+      "id": 1006,
+      "sid": 1005,
+      "cid": 1001,
+      "slotId": 1004,
+      "date": "2026-12-13",
+      "time": "10:00 AM",
+      "topic": "Web project stress",
+      "status": "confirmed",
+      "rating": null,
+      "comment": "",
+      "notes": ""
+    }
+  ],
+  "moods": [
+    {
+      "id": 1015,
+      "uid": 1005,
+      "date": "2026-12-12",
+      "val": 5,
+      "note": ""
+    }
+  ],
+  "chats": [
+    {
+      "id": 1010,
+      "thread": "1005-1001",
+      "from": "student",
+      "text": "Hello,Sir",
+      "t": 1797067593062
+    },
+    {
+      "id": 1013,
+      "thread": "1005-1001",
+      "from": "counselor",
+      "text": "Hello,Mosaddek.",
+      "t": 1797067677787
+    },
+    {
+      "id": 1016,
+      "thread": "1005-1001",
+      "from": "student",
+      "text": "Oi",
+      "t": 1797080989205
+    },
+    {
+      "id": 1018,
+      "thread": "1005-1001",
+      "from": "counselor",
+      "text": "Hello",
+      "t": 1797081070770
+    },
+    {
+      "id": 1020,
+      "thread": "1005-1001",
+      "from": "student",
+      "text": ".",
+      "t": 1797081079447
+    }
+  ],
+  "aichat": [],
+  "alerts": [],
+  "notifs": [
+    {
+      "id": 1002,
+      "uid": 1,
+      "text": "New counselor application: Md Tanim",
+      "t": 1797066877199,
+      "read": false
+    },
+    {
+      "id": 1003,
+      "uid": 1001,
+      "text": "Your counselor account was approved",
+      "t": 1797066993204,
+      "read": true
+    },
+    {
+      "id": 1007,
+      "uid": 1001,
+      "text": "New session request from mosaddek029",
+      "t": 1797067550026,
+      "read": true
+    },
+    {
+      "id": 1011,
+      "uid": 1001,
+      "text": "New message from mosaddek029",
+      "t": 1797067593062,
+      "read": true
+    },
+    {
+      "id": 1012,
+      "uid": 1005,
+      "text": "Your session on 2026-12-13 is confirmed",
+      "t": 1797067652430,
+      "read": false
+    },
+    {
+      "id": 1014,
+      "uid": 1005,
+      "text": "New message from Md Tanim",
+      "t": 1797067677787,
+      "read": false
+    },
+    {
+      "id": 1017,
+      "uid": 1001,
+      "text": "New message from mosaddek029",
+      "t": 1797080989205,
+      "read": false
+    },
+    {
+      "id": 1019,
+      "uid": 1005,
+      "text": "New message from Md Tanim",
+      "t": 1797081070770,
+      "read": false
+    },
+    {
+      "id": 1021,
+      "uid": 1001,
+      "text": "New message from mosaddek029",
+      "t": 1797081079447,
+      "read": false
+    }
+  ],
+  "journal": [],
+  "checks": [],
+  "bookmarks": [],
+  "reports": [],
+  "resources": [
+    {
+      "id": 600,
+      "title": "Beating exam anxiety",
+      "cat": "Stress",
+      "body": "Break your syllabus into small daily blocks. Sleep before the exam matters more than one extra hour of revision. If your mind races, write the worry down, then write one small action you can take."
+    },
+    {
+      "id": 601,
+      "title": "Better sleep in 3 steps",
+      "cat": "Sleep",
+      "body": "Keep a fixed wake-up time. Put your phone away 30 minutes before bed. If you cannot sleep after 20 minutes, get up, do something calm, and return when sleepy."
+    },
+    {
+      "id": 602,
+      "title": "2-minute breathing exercise",
+      "cat": "Calm",
+      "body": "Breathe in through your nose for 4 counts, hold for 2, breathe out slowly for 6. Repeat for two minutes. Let your shoulders drop on each exhale."
+    },
+    {
+      "id": 603,
+      "title": "Talking to someone you trust",
+      "cat": "Support",
+      "body": "Pick one person you feel safe with. You do not need perfect words. Start with: I have been struggling lately and I would like to talk."
+    },
+    {
+      "id": 604,
+      "title": "Managing study stress",
+      "cat": "Stress",
+      "body": "Use short focus sessions with breaks. Move your body once a day. Compare yourself to your own last week, not to classmates."
+    }
+  ],
+  "settings": {
+    "keywords": [
+      "suicide",
+      "kill myself",
+      "end my life",
+      "self harm",
+      "hurt myself",
+      "want to die"
+    ],
+    "helpline": "In an emergency in Bangladesh, call 999."
+  }
+}
